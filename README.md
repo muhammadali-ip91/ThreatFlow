@@ -6,7 +6,7 @@ A distributed microservices-based cybersecurity platform that ingests, processes
 
 **Course**: COMP-370 - Software Construction and Development  
 **Institution**: Pak-Austria Fachhochschule (PAF-IAST)  
-**Batch**: Fall 2022  
+**Batch**: Fall 2023  
 **Semester**: 6th  
 **Instructor**: Dr. Malik Nabeel Ahmed Awan  
 **Date**: May 1, 2026
@@ -67,7 +67,7 @@ Ranking → Storage → Database → Query API
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/threatflow/threatflow.git
+git clone https://github.com/muhammadali-ip91/ThreatFlow
 cd ThreatFlow
 ```
 
