@@ -1,0 +1,17 @@
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\config\KafkaConfig.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\controllers\IngestionController.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\controllers\QueryController.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\dto\ExtractedIOCDTO.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\dto\RankingRequestDTO.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\dto\RankingResponseDTO.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\kafka\KafkaConsumerService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\kafka\KafkaProducerService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\models\IOC.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\repositories\IOCRepository.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\services\ExtractionService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\services\IngestionService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\services\ProcessingService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\services\RankingService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\services\StorageService.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\ThreatFlowApplication.java
+D:\project SCD\ThreatFlow\src\main\java\com\example\ThreatFlow\utils\IOCValidator.java
